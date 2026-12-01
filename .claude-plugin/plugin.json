@@ -1,0 +1,40 @@
+{
+  "name": "testosaurus",
+  "displayName": "Testosaurus",
+  "version": "0.1.2",
+  "description": "Turn beta-tester feedback into tested draft PRs: add the Testosaurus widget, triage the inbox, fix the top issue on a branch and report the fix back. Works with a triage key.",
+  "author": {
+    "name": "Goose Data S.R.L.",
+    "url": "https://testosaurus.dev"
+  },
+  "homepage": "https://testosaurus.dev/docs/agents",
+  "repository": "https://github.com/testosaurus-dev/testosaurus-plugin",
+  "license": "MIT",
+  "keywords": [
+    "testosaurus",
+    "feedback",
+    "beta-testing",
+    "bug-triage",
+    "issue-triage",
+    "mcp",
+    "draft-pr",
+    "qa"
+  ],
+  "documentationUrl": "https://testosaurus.dev/docs/mcp",
+  "privacyPolicyUrl": "https://testosaurus.dev/docs/privacy-policy",
+  "termsOfServiceUrl": "https://testosaurus.dev/docs/terms",
+  "userConfig": {
+    "management_key": {
+      "type": "string",
+      "title": "Testosaurus access key",
+      "description": "Testosaurus access key. In the dashboard, open settings → agent access and create a key under Access keys with the kind triage key.",
+      "sensitive": true,
+      "required": true
+    },
+    "default_project": {
+      "type": "string",
+      "title": "Default project (optional)",
+      "description": "Project id or name the commands use when you do not name one. Leave empty to be asked."
+    }
+  }
+}

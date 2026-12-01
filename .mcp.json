@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "testosaurus": {
+      "type": "http",
+      "url": "https://testosaurus.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.management_key}"
+      }
+    }
+  }
+}
